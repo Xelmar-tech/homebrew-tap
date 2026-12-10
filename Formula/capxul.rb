@@ -1,9 +1,9 @@
 class Capxul < Formula
   desc "Capxul command-line diagnostics and configuration"
   homepage "https://github.com/Xelmar-tech/homebrew-tap"
-  url "https://registry.npmjs.org/@capxul/cli/-/cli-4.20.0-beta.44.tgz"
-  version "4.20.0-beta.44"
-  sha256 "8369a9d584898428cf1e4dc59a9f26ba3d8b0c2102e976ac733388c518b3e5a4"
+  url "https://registry.npmjs.org/@capxul/cli/-/cli-4.20.0-beta.45.tgz"
+  version "4.20.0-beta.45"
+  sha256 "e3131b4e682fc199b7230d95c0c4025a95ebf2f78b169410f2c5d04c75150482"
   # The upstream npm package retains its UNLICENSED metadata.
   license :cannot_represent
 
